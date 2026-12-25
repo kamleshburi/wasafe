@@ -4,10 +4,10 @@ window.WAPRO_SITE = {
   "edgeStore": "",
   "firefoxStore": "",
   "operaStore": "",
-  "issues": "",
-  "supportMail": "",
-  "supportEmail": "",
+  "issues": "https://github.com/kamleshburi/wasafe/issues",
+  "supportMail": "mailto:kamaleshburi@gmail.com?subject=WASafe%20support",
+  "supportEmail": "kamaleshburi@gmail.com",
   "serverGuide": "",
-  "feedbackForm": "",
+  "feedbackForm": "https://github.com/kamleshburi/wasafe/issues",
   "creatorName": "Kamlesh Buri Mandasi"
 };
