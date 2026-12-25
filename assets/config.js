@@ -5,8 +5,8 @@ window.WAPRO_SITE = {
   "firefoxStore": "",
   "operaStore": "",
   "issues": "https://github.com/kamleshburi/wasafe/issues",
-  "supportMail": "mailto:kamaleshburi@gmail.com?subject=WASafe%20support",
-  "supportEmail": "kamaleshburi@gmail.com",
+  "supportMail": "mailto:dev.kamleshburi+wasafe@gmail.com?subject=WASafe%20support",
+  "supportEmail": "dev.kamleshburi+wasafe@gmail.com",
   "serverGuide": "",
   "feedbackForm": "https://github.com/kamleshburi/wasafe/issues",
   "creatorName": "Kamlesh Buri Mandasi"
