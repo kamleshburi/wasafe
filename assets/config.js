@@ -2,7 +2,7 @@
 window.WAPRO_SITE = {
   "chromeStore": "",
   "edgeStore": "",
-  "firefoxStore": "",
+  "firefoxStore": "https://addons.mozilla.org/firefox/addon/wasafe/",
   "operaStore": "",
   "issues": "https://github.com/kamleshburi/wasafe/issues",
   "supportMail": "mailto:dev.kamleshburi+wasafe@gmail.com?subject=WASafe%20support",
